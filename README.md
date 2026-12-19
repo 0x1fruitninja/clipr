@@ -1,35 +1,42 @@
+<div align="center">
+
 # Clipr
 
-**Gaming-Clips schneiden ohne Qualitätsverlust.** Ein schlanker Video-Cutter für Windows: Aufnahme reinziehen, mit einer Taste schneiden, exportieren. Auflösung und Bildrate bleiben exakt wie aufgenommen.
+**Clips schneiden, ohne dass sie schlechter werden.**
 
-> 🚧 **In Entwicklung.** Der Quellcode ist nicht öffentlich. Hier gibt es Updates, Screenshots und später den Download.
+Reinziehen. S drücken. Fertig.
 
-![Clipr-Editor](bilder/editor.png)
+<br>
 
-## Funktionen
+<img src="bilder/editor.png" alt="Clipr" width="900">
 
-- **Verlustfrei schneiden:** kein Neu-Kodieren, 60, 144 oder 240 FPS bleiben erhalten
-- **Schneiden mit S:** an jeder Stelle schneiden, unnötige Stücke mit Entf entfernen
-- **Schneller Export:** so schnell wie ein Kopiervorgang
-- **Formate:** MP4, MKV, MOV oder nur Ton (M4A)
-- **Zusammenfügen:** mehrere Stücke einzeln speichern oder zu einem Clip verbinden
-- **Eigene Einstellungen:** Auflösung, Bildrate und Qualität wählbar, wenn die Datei kleiner sein soll
-- **Lokal:** nichts wird hochgeladen, kein Konto nötig
+<br>
+<br>
 
-![Export-Fenster](bilder/export.png)
+`Windows` · `kostenlos` · `in Arbeit`
 
-## Status
+</div>
 
-- [x] Editor mit Vorschau und Zeitleiste
-- [x] Verlustfreier Export, Zusammenfügen, Neu-Kodieren
-- [x] Website
-- [ ] Windows-Installer
-- [ ] Erste öffentliche Version
+<br>
 
-## Download
+### Worum geht's?
 
-Folgt bald für Windows 10 und 11.
+Du hast 40 Minuten Aufnahme und willst nur die 30 Sekunden, in denen was passiert ist. Clipr schneidet genau die raus, ohne das Video neu zu rendern. Deine 60 oder 144 FPS bleiben 60 oder 144 FPS, und der Export dauert ein paar Sekunden.
 
----
+### Was geht
 
-© 2026 Clipr. Alle Rechte vorbehalten.
+- Mit **S** schneiden, mit **Entf** weg damit
+- Exportieren als MP4, MKV, MOV oder nur den Ton
+- Mehrere Stücke einzeln speichern oder zu einem Clip zusammenfügen
+- Wenn die Datei kleiner sein soll: Auflösung und Bildrate selbst einstellen
+- Alles bleibt auf deinem PC, kein Konto, kein Upload
+
+<br>
+
+<img src="bilder/export.png" alt="Export" width="900">
+
+<br>
+
+### Wann kommt's?
+
+Ich bau gerade dran. Der Download für Windows kommt hier rein, sobald er fertig ist. Lass gern einen ⭐ da.

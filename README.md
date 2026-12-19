@@ -13,7 +13,9 @@ Reinziehen. S drücken. Fertig.
 <br>
 <br>
 
-`Windows` · `kostenlos` · `in Arbeit`
+### [⬇️ Für Windows herunterladen](https://github.com/0x1fruitninja/clipr/releases/latest)
+
+`Windows 10/11` · `kostenlos` · `Testversion`
 
 </div>
 
@@ -37,6 +39,11 @@ Du hast 40 Minuten Aufnahme und willst nur die 30 Sekunden, in denen was passier
 
 <br>
 
-### Wann kommt's?
+### Download
 
-Ich bau gerade dran. Der Download für Windows kommt hier rein, sobald er fertig ist. Lass gern einen ⭐ da.
+Die erste Testversion ist da: **[Releases](https://github.com/0x1fruitninja/clipr/releases/latest)**
+
+- **Clipr-Setup** — Installer, einmal ausführen und fertig
+- **Clipr-Portable** — ohne Installation starten
+
+Für Windows 10 und 11 (64-Bit). FFmpeg ist schon dabei. Ich bau weiter dran, lass gern einen ⭐ da.

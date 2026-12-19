@@ -2,48 +2,53 @@
 
 # Clipr
 
-**Clips schneiden, ohne dass sie schlechter werden.**
+Verlustfreier Video-Cutter für Gaming-Clips unter Windows.
 
-Reinziehen. S drücken. Fertig.
+[![Download](https://img.shields.io/github/v/release/0x1fruitninja/clipr?label=Download&style=flat-square&color=3B5BDB)](https://github.com/0x1fruitninja/clipr/releases/latest)
+![Platform](https://img.shields.io/badge/Windows-10%20%7C%2011-informational?style=flat-square)
+![Preis](https://img.shields.io/badge/Preis-kostenlos-brightgreen?style=flat-square)
+![Status](https://img.shields.io/badge/Status-Beta-orange?style=flat-square)
 
-<br>
-
-<img src="bilder/editor.png" alt="Clipr" width="900">
-
-<br>
-<br>
-
-### [⬇️ Für Windows herunterladen](https://github.com/0x1fruitninja/clipr/releases/latest)
-
-`Windows 10/11` · `kostenlos` · `Testversion`
+<img src="bilder/editor.png" alt="Clipr Editor" width="880">
 
 </div>
 
 <br>
 
-### Worum geht's?
+## Überblick
 
-Du hast 40 Minuten Aufnahme und willst nur die 30 Sekunden, in denen was passiert ist. Clipr schneidet genau die raus, ohne das Video neu zu rendern. Deine 60 oder 144 FPS bleiben 60 oder 144 FPS, und der Export dauert ein paar Sekunden.
+Clipr schneidet lange Spielaufnahmen auf die entscheidenden Momente zusammen – ohne das Video neu zu kodieren. Auflösung, Bildrate und Bitrate bleiben identisch mit dem Original, und der Export läuft so schnell wie ein Kopiervorgang.
 
-### Was geht
+## Funktionen
 
-- Mit **S** schneiden, mit **Entf** weg damit
-- Exportieren als MP4, MKV, MOV oder nur den Ton
-- Mehrere Stücke einzeln speichern oder zu einem Clip zusammenfügen
-- Wenn die Datei kleiner sein soll: Auflösung und Bildrate selbst einstellen
-- Alles bleibt auf deinem PC, kein Konto, kein Upload
+| | |
+|---|---|
+| **Verlustfrei** | Kein Neu-Rendern. 60, 144 oder 240 FPS bleiben erhalten. |
+| **Schneller Schnitt** | Mit `S` trennen, mit `Entf` entfernen. |
+| **Formate** | Export als MP4, MKV, MOV oder nur Audio (M4A). |
+| **Mehrere Clips** | Stücke einzeln speichern oder zu einer Datei zusammenfügen. |
+| **Flexibel** | Auflösung, Bildrate und Qualität bei Bedarf frei wählbar. |
+| **Lokal** | Läuft komplett offline – kein Konto, kein Upload. |
 
 <br>
 
-<img src="bilder/export.png" alt="Export" width="900">
+<div align="center">
+<img src="bilder/export.png" alt="Export-Dialog" width="880">
+</div>
 
 <br>
 
-### Download
+## Download
 
-Die erste Testversion ist da: **[Releases](https://github.com/0x1fruitninja/clipr/releases/latest)**
+Aktuelle Version: **[Releases →](https://github.com/0x1fruitninja/clipr/releases/latest)**
 
-- **Clipr-Setup** — Installer, einmal ausführen und fertig
-- **Clipr-Portable** — ohne Installation starten
+| Datei | Beschreibung |
+|---|---|
+| `Clipr-Setup` | Installer – einmal ausführen, fertig eingerichtet. |
+| `Clipr-Portable` | Startet ohne Installation. |
 
-Für Windows 10 und 11 (64-Bit). FFmpeg ist schon dabei. Ich bau weiter dran, lass gern einen ⭐ da.
+Für Windows 10 und 11 (64-Bit). FFmpeg ist enthalten.
+
+## Status
+
+Aktive Entwicklung. Feedback und Sterne sind willkommen.

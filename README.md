@@ -1,6 +1,6 @@
 <div align="center">
 
-# Clipr
+# clipr
 
 Verlustfreier Video-Cutter für Gaming-Clips unter Windows.
 

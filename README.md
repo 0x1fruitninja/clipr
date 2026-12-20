@@ -2,7 +2,7 @@
 
 # clipr
 
-Verlustfreier Video-Cutter für Gaming-Clips unter Windows.
+verlustfreier video-cutter für windows
 
 [![Download](https://img.shields.io/github/v/release/0x1fruitninja/clipr?label=Download&style=flat-square&color=3B5BDB)](https://github.com/0x1fruitninja/clipr/releases/latest)
 ![Platform](https://img.shields.io/badge/Windows-10%20%7C%2011-informational?style=flat-square)
